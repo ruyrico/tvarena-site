@@ -77,8 +77,9 @@ Para ver os identificadores (slugs) de todos: `python3 tools/slugs.py` (ou `pyth
     date:'26/09', hora:'14h30', body:['parágrafo 1','parágrafo 2', ...], src:[['ge','https://...'],['Lance','https://...']]},
    ```
    - `sp`: `futebol`, `volei`, `basquete`, `lutas`, `motor` ou `tenis`.
-   - `autor` (obrigatório em futebol de clubes): `'ruy-avila'` se for de clube da Série A (inclusive copas),
-     `'andre-veras'` se for de clube da Série B ou balanço de acesso/rebaixamento. Ver "Assinatura das matérias".
+   - `autor` (obrigatório em futebol de clubes): `'joao-marcelo'` para Libertadores, competições internacionais e
+     estaduais do Sul e Sudeste; `'andre-veras'` para acesso/rebaixamento e clube da Série B; `'ruy-avila'` para clube
+     da Série A (inclusive Copa do Brasil). Ver "Assinatura das matérias".
    - `quem`: slugs de quem a notícia trata. A matéria aparece na página de **cada um** deles **e** na aba do esporte.
      Ex.: clássico `quem:['flamengo','fluminense']`; luta `quem:['alexandre-pantoja']`.
    - Notícia do esporte que não é de nenhum clube/atleta do site (Seleção, CBF, arbitragem, outro evento): `quem:[]`
@@ -128,12 +129,19 @@ fotos fixas em `assets/autores/`). Não é preciso fazer nada ao publicar, basta
 **Regra do Ruy para toda matéria nova de futebol de clube (desde 05/12/2026): preencha sempre o campo `autor`.**
 O campo `autor` no item do `PLANTAO` tem prioridade sobre a regra automática acima (que continua valendo para as
 matérias antigas sem o campo).
-- Matéria de clube da Série A (inclusive Copa do Brasil, Libertadores e demais copas) → `autor:'ruy-avila'`.
-- Matéria de clube da Série B → `autor:'andre-veras'`.
-- Jogo entre um clube da A e um da B → `autor:'ruy-avila'`.
-- Acesso e rebaixamento das Séries A e B (balanços de quem caiu e de quem subiu) → `autor:'andre-veras'`.
-- Fora do futebol de clubes (vôlei, basquete, lutas, motor, tênis, Seleção, futebol feminino): não preencha `autor`
-  (sai como Redação TV Arena).
+Vale a primeira regra que se aplicar, nesta ordem:
+1. **João Marcelo** (`autor:'joao-marcelo'`), com clube da Série A ou da Série B:
+   - Libertadores;
+   - competições internacionais: Sul-Americana, Recopa Sul-Americana, Copa Intercontinental, Mundial de Clubes,
+     amistosos e torneios no exterior;
+   - estaduais do Sul e do Sudeste: Paulista, Carioca, Mineiro, Capixaba, Gaúcho, Catarinense e Paranaense
+     (jogos, sorteios, tabelas, finais).
+2. **Andre Veras** (`autor:'andre-veras'`): acesso e rebaixamento das Séries A e B (balanços de quem caiu e de quem subiu).
+3. **Ruy Ávila** (`autor:'ruy-avila'`): qualquer outra matéria de clube da Série A, inclusive Copa do Brasil e
+   Supercopa do Brasil, e jogo entre um clube da A e um da B.
+4. **Andre Veras** (`autor:'andre-veras'`): qualquer outra matéria de clube da Série B.
+5. Fora do futebol de clubes (vôlei, basquete, lutas, motor, tênis, Seleção, futebol feminino): não preencha `autor`
+   (sai como Redação TV Arena).
 Exemplo: `{id:'...', sp:'futebol', quem:['gremio','palmeiras'], autor:'ruy-avila', k:'Copa do Brasil · Final', ...}`
 
 Cada jornalista tem página própria em `/autor/<slug>/`, gerada pelo `build_pages.py`. Não troque as fotos nem os textos
