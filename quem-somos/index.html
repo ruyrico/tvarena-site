@@ -119,7 +119,8 @@ document.addEventListener('click',function(e){
   var b=e.target.closest&&e.target.closest('[data-share]');if(!b)return;
   var h=document.querySelector('main h1'),t=h?h.textContent.trim():document.title,c=document.querySelector('link[rel=canonical]'),u=c?c.href:location.href.split('#')[0];
   if(b.getAttribute('data-share')==='wa'){window.open('https://wa.me/?text='+encodeURIComponent(t+'\n\n'+u),'_blank','noopener');return;}
-  function ok(){var o=b.lastChild.textContent;b.lastChild.textContent='Link copiado ✓';setTimeout(function(){b.lastChild.textContent=o;},2000);}
+  if(b.getAttribute('data-share')==='text'){var ar=b.closest('article')||document,dk=ar.querySelector('.dek'),ph=ar.querySelector('[data-art]'),em={futebol:'⚽',selecao:'⚽',volei:'🏐',basquete:'🏀',lutas:'🥊',motor:'🏎️',tenis:'🎾'}[ph?ph.getAttribute('data-art'):'']||'📰',ds=dk?dk.textContent.trim():'';u=em+' *'+t.replace(/\*/g,'')+'*\n\n'+(ds?ds+(/[.!?…]$/.test(ds)?'':'.')+'\n\n':'')+'Leia mais 👇\n'+u;}
+  function ok(){if(b.dataset.busy)return;b.dataset.busy=1;var o=b.lastChild.textContent;b.lastChild.textContent=b.getAttribute('data-share')==='text'?'Texto copiado ✓':'Link copiado ✓';setTimeout(function(){b.lastChild.textContent=o;delete b.dataset.busy;},2000);}
   function fb(){var x=document.createElement('textarea');x.value=u;document.body.appendChild(x);x.select();try{document.execCommand('copy');ok();}catch(_){}x.remove();}
   try{navigator.clipboard.writeText(u).then(ok,fb);}catch(_){fb();}
 });

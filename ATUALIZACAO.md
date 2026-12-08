@@ -158,5 +158,5 @@ ou placar mudam. Arte 100% própria: não use fotos de terceiros. Fontes livres 
 ## Links compartilháveis (WhatsApp, redes sociais)
 
 Ao abrir uma matéria no app, a barra de endereço passa a mostrar `/noticias/<id>/` (e não `/#an-...`), e cada matéria tem os botões
-"WhatsApp" e "Copiar link". Assim o WhatsApp mostra o título, a linha fina e a capa da própria matéria.
+"WhatsApp", "Copiar link" e "Copiar texto" (título, linha fina e link, para colar no canal do WhatsApp). Assim o WhatsApp mostra o título, a linha fina e a capa da própria matéria.
 O mapa `#hash → /noticias/<id>/` é gerado pelo `build_pages.py` em `assets/links.js`. Não edite à mão.
