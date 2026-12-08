@@ -272,7 +272,7 @@ FOOTER = """<footer id="rodape">
       <div class="fcol"><strong>EDITORIAS</strong><a href="/futebol/">Futebol</a><a href="/basquete/">Basquete</a><a href="/volei/">Vôlei</a><a href="/lutas/">Lutas</a><a href="/motor/">Motor</a><a href="/tenis/">Tênis</a><a href="/times/">Times</a><a href="/noticias/">Todas as notícias</a></div>
       <div class="fcol"><strong>INSTITUCIONAL</strong><a href="/quem-somos/">Quem somos</a><a href="/quem-somos/#expediente">Expediente</a><a href="/anuncie/">Anuncie</a><a href="/politica-de-privacidade/">Política de privacidade</a><a href="/termos-de-uso/">Termos de uso</a></div>
       <div class="fcol"><strong>SIGA</strong><a href="/#whatsapp">Canal no WhatsApp</a></div>
-      <div class="fcol"><strong>REDAÇÃO</strong><a class="mail" href="mailto:tvarenaesportes@gmail.com">tvarenaesportes@gmail.com</a><span>São Paulo (SP)</span><a href="/contato/">Contato</a></div>
+      <div class="fcol"><strong>REDAÇÃO</strong><a class="mail" href="mailto:tvarenaesportes@gmail.com">tvarenaesportes@gmail.com</a><a href="https://wa.me/5511918246781" target="_blank" rel="noopener">WhatsApp: (11) 91824-6781</a><span>São Paulo (SP)</span><a href="/contato/">Contato</a></div>
     </div>
     <div class="legal"><span>© {year} TV Arena Esportes · CNPJ 53.743.776/0001-68</span><span>Todos os direitos reservados</span></div>
   </div>
@@ -322,7 +322,7 @@ def crumbs_ld(parts):
 
 ORG = {"@type": "NewsMediaOrganization", "name": "TV Arena Esportes", "url": SITE + "/",
        "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo.png", "width": 600, "height": 120},
-       "email": "tvarenaesportes@gmail.com"}
+       "email": "tvarenaesportes@gmail.com", "telephone": "+55 11 91824-6781"}
 
 
 # --------------------------------------------------------------------------- build

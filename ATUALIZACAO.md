@@ -6,7 +6,7 @@ Tudo que vai para a branch `main` deste repositório é publicado automaticament
 Público: leitores brasileiros. Todo texto em **português do Brasil**, tom jornalístico, direto,
 sem cara de IA (nada de "No cenário atual...", "Vale ressaltar", listas de emoji).
 Nome da marca: **TV Arena Esportes** (nunca "Sports"). Redação: São Paulo (SP),
-e-mail tvarenaesportes@gmail.com. Direção de reportagem: Ruy Ávila, Andre Veras, João Marcelo.
+e-mail tvarenaesportes@gmail.com, WhatsApp (11) 91824-6781. Direção de reportagem: Ruy Ávila, Andre Veras, João Marcelo.
 
 ## Rotina diária
 

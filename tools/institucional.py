@@ -4,6 +4,7 @@ Cada entrada: slug -> (título, descrição para o Google, corpo em HTML).
 """
 
 EMAIL = '<a href="mailto:tvarenaesportes@gmail.com">tvarenaesportes@gmail.com</a>'
+WHATS = '<a href="https://wa.me/5511918246781" target="_blank" rel="noopener">(11) 91824-6781</a>'
 ATUALIZADO = "14 de outubro de 2026"
 CNPJ = "53.743.776/0001-68"
 
@@ -32,6 +33,7 @@ A correção é feita na própria matéria.</p>
 <li>Redação: São Paulo (SP)</li>
 <li>CNPJ: {CNPJ}</li>
 <li>Contato: {EMAIL}</li>
+<li>WhatsApp: {WHATS}</li>
 </ul>
 <p>Leia também a nossa <a href="/politica-de-privacidade/">Política de privacidade</a> e os
 <a href="/termos-de-uso/">Termos de uso</a>.</p>
@@ -40,7 +42,7 @@ A correção é feita na própria matéria.</p>
 "contato": ("Contato",
 "Fale com a redação da TV Arena Esportes: sugestões de pauta, correções, anúncios e parcerias.",
 f"""
-<p>O canal oficial de contato da TV Arena Esportes é o e-mail {EMAIL}. Respondemos em dias úteis.</p>
+<p>Fale com a TV Arena Esportes pelo e-mail {EMAIL} ou pelo WhatsApp {WHATS}. Respondemos em dias úteis.</p>
 <ul>
 <li><b>Sugestão de pauta ou informação:</b> conte o que aconteceu e, se puder, indique a fonte.</li>
 <li><b>Correção:</b> envie o link da matéria e o trecho que precisa ser corrigido.</li>
@@ -72,7 +74,7 @@ nem de produto ou serviço ilegal. Anúncios de apostas, se aceitos, seguem a le
 (somente operadoras autorizadas, público maior de 18 anos e mensagens de jogo responsável).</p>
 
 <h2>Fale com a gente</h2>
-<p>Envie um e-mail para {EMAIL} com o assunto "Quero anunciar" e conte o que você precisa.
+<p>Envie um e-mail para {EMAIL} com o assunto "Quero anunciar" ou chame no WhatsApp {WHATS} e conte o que você precisa.
 Enviamos formatos, audiência e valores.</p>
 """),
 
